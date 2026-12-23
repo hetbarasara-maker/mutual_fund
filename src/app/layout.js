@@ -18,6 +18,7 @@ export const metadata = {
 
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import AIChatbot from "../components/AIChatbot";
 
 export default function RootLayout({ children }) {
   return (
@@ -31,6 +32,7 @@ export default function RootLayout({ children }) {
           {children}
         </main>
         <Footer />
+        <AIChatbot />
       </body>
     </html>
   );
